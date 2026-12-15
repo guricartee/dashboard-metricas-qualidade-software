@@ -14,7 +14,7 @@ O projeto utiliza a abordagem **GQM (Goal-Question-Metric)**, relacionando objet
 
 Confira abaixo uma prévia do dashboard desenvolvido:
 
-![Dashboard de Métricas de Qualidade de Software](images/dashboard.png)
+![Dashboard de Métricas de Qualidade de Software](images/dashboard_metricas.png)
 
 ## Funcionalidades
 
