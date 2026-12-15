@@ -10,6 +10,12 @@ Demonstrar como métricas e indicadores de qualidade podem auxiliar equipes de d
 
 O projeto utiliza a abordagem **GQM (Goal-Question-Metric)**, relacionando objetivos, perguntas e métricas para estruturar o monitoramento da qualidade de software.
 
+## Visualização do Dashboard
+
+Confira abaixo uma prévia do dashboard desenvolvido:
+
+![Dashboard de Métricas de Qualidade de Software](images/dashboard.png)
+
 ## Funcionalidades
 
 - Monitoramento de disponibilidade, desempenho e taxa de erros.
